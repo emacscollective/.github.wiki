@@ -1,16 +1,8 @@
-For technical reason we cannot link to the actual discussions page.
-
-This is where you can find the link to the discussion page (after returning to the previous page):
-
-![](http://readme.emacsair.me/discussions.png)
-
-## But before you do that, please first consult the documentation!
-
-Some of these packages have manuals, including:
-
-- [borg](https://emacsmirror.net/manual/borg/)
-- [epkg](https://emacsmirror.net/manual/epkg/)
-
-Some of these packages have wikis with additional information:
-
-![](http://readme.emacsair.me/wiki.png)
+- [View and create discussions about `auto-compile`](https://github.com/emacscollective/auto-compile/discussions)
+- [View and create discussions about `borg`](https://github.com/emacscollective/borg/discussions)
+- [View and create discussions about `elx`](https://github.com/emacscollective/elx/discussions)
+- [View and create discussions about `emacs.g`](https://github.com/emacscollective/emacs.g/discussions)
+- [View and create discussions about `emir`](https://github.com/emacscollective/emir/discussions)
+- [View and create discussions about `epkg`](https://github.com/emacscollective/epkg/discussions)
+- [View and create discussions about `epkg-marginalia`](https://github.com/emacscollective/epkg-marginalia/discussions)
+- [View and create discussions about `no-littering`](https://github.com/emacscollective/no-littering/discussions)

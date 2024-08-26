@@ -1,0 +1,8 @@
+- [Request help with `auto-compile`](https://github.com/emacscollective/auto-compile/discussions/categories/q-a/)
+- [Request help with `borg`](https://github.com/emacscollective/borg/discussions/categories/q-a/)
+- [Request help with `elx`](https://github.com/emacscollective/elx/discussions/categories/q-a/)
+- [Request help with `emacs.g`](https://github.com/emacscollective/emacs.g/discussions/categories/q-a/)
+- [Request help with `emir`](https://github.com/emacscollective/emir/discussions/categories/q-a/)
+- [Request help with `epkg`](https://github.com/emacscollective/epkg/discussions/categories/q-a/)
+- [Request help with `epkg-marginalia`](https://github.com/emacscollective/epkg-marginalia/discussions/categories/q-a/)
+- [Request help with `no-littering`](https://github.com/emacscollective/no-littering/discussions/categories/q-a/)

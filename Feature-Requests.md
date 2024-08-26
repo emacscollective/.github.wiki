@@ -1,0 +1,8 @@
+- [Suggest feature for `auto-compile`](https://github.com/emacscollective/auto-compile/discussions/categories/ideas/)
+- [Suggest feature for `borg`](https://github.com/emacscollective/borg/discussions/categories/ideas/)
+- [Suggest feature for `elx`](https://github.com/emacscollective/elx/discussions/categories/ideas/)
+- [Suggest feature for `emacs.g`](https://github.com/emacscollective/emacs.g/discussions/categories/ideas/)
+- [Suggest feature for `emir`](https://github.com/emacscollective/emir/discussions/categories/ideas/)
+- [Suggest feature for `epkg`](https://github.com/emacscollective/epkg/discussions/categories/ideas/)
+- [Suggest feature for `epkg-marginalia`](https://github.com/emacscollective/epkg-marginalia/discussions/categories/ideas/)
+- [Suggest feature for `no-littering`](https://github.com/emacscollective/no-littering/discussions/categories/ideas/)

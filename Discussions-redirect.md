@@ -1,8 +1,0 @@
-- [View and create discussions about `auto-compile`](https://github.com/emacscollective/auto-compile/discussions)
-- [View and create discussions about `borg`](https://github.com/emacscollective/borg/discussions)
-- [View and create discussions about `elx`](https://github.com/emacscollective/elx/discussions)
-- [View and create discussions about `emacs.g`](https://github.com/emacscollective/emacs.g/discussions)
-- [View and create discussions about `emir`](https://github.com/emacscollective/emir/discussions)
-- [View and create discussions about `epkg`](https://github.com/emacscollective/epkg/discussions)
-- [View and create discussions about `epkg-marginalia`](https://github.com/emacscollective/epkg-marginalia/discussions)
-- [View and create discussions about `no-littering`](https://github.com/emacscollective/no-littering/discussions)
